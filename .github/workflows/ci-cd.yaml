@@ -30,7 +30,7 @@ jobs:
       # The starter's WASM rule-engine tests need tests/rule_engine.wasm, a compiled plugin that
       # isn't in the repo (the feature is off in production), so CI runs the catalog tests.
       - name: Unit tests
-        run: cargo test --lib data::
+        run: cargo test --lib -- data::tests
 
   build-and-push:
     needs: test
